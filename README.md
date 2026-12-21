@@ -58,3 +58,5 @@ Client / Browser
        │
        ▼ (Rendered HTML + CSS Response)
  Client / Browser
+
+## checked and used for github_demo.
